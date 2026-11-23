@@ -1,8 +1,8 @@
 {
  "username": "MarkockiAdam",
  "name": "Adam",
- "generated_at": "2026-11-22T11:34:33Z",
- "public_repos": 17,
+ "generated_at": "2026-11-23T12:59:25Z",
+ "public_repos": 18,
  "followers": 2,
  "stars": 4,
  "languages": [
@@ -29,6 +29,12 @@
  ],
  "recent": [
   {
+   "name": "Portfolio-Website",
+   "language": null,
+   "description": "",
+   "stars": 0
+  },
+  {
    "name": "almanac",
    "language": null,
    "description": "",
@@ -51,12 +57,6 @@
    "language": "JavaScript",
    "description": "Adam Markocki \u2014 Macintosh 1984 portfolio",
    "stars": 1
-  },
-  {
-   "name": "Kalkulator-Sejmowy",
-   "language": "HTML",
-   "description": "",
-   "stars": 0
   }
  ]
 }
