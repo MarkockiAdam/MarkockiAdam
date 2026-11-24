@@ -1,11 +1,11 @@
 {
  "username": "MarkockiAdam",
- "generated_at": "2026-11-23T12:59:24Z",
+ "generated_at": "2026-11-24T13:51:09Z",
  "range": {
   "from": "2025-11-23",
-  "to": "2026-11-23"
+  "to": "2026-11-24"
  },
- "total": 1879,
+ "total": 1899,
  "days": [
   {
    "date": "2025-11-23",
@@ -1835,7 +1835,12 @@
   {
    "date": "2026-11-23",
    "level": 1,
-   "count": 4
+   "count": 21
+  },
+  {
+   "date": "2026-11-24",
+   "level": 1,
+   "count": 3
   }
  ]
 }
