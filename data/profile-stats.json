@@ -1,7 +1,7 @@
 {
  "username": "MarkockiAdam",
  "name": "Adam",
- "generated_at": "2026-11-28T11:54:53Z",
+ "generated_at": "2026-11-29T12:04:43Z",
  "public_repos": 18,
  "followers": 2,
  "stars": 4,
@@ -12,7 +12,7 @@
   },
   {
    "name": "JavaScript",
-   "repos": 2
+   "repos": 3
   },
   {
    "name": "TypeScript",
@@ -30,7 +30,7 @@
  "recent": [
   {
    "name": "Portfolio-Website",
-   "language": null,
+   "language": "JavaScript",
    "description": "",
    "stars": 0
   },
