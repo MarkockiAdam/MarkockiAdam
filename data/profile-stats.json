@@ -1,18 +1,22 @@
 {
  "username": "MarkockiAdam",
  "name": "Adam",
- "generated_at": "2026-12-03T02:30:46Z",
- "public_repos": 18,
+ "generated_at": "2026-12-04T04:27:08Z",
+ "public_repos": 22,
  "followers": 2,
  "stars": 4,
  "languages": [
   {
    "name": "HTML",
-   "repos": 8
+   "repos": 9
   },
   {
    "name": "JavaScript",
    "repos": 3
+  },
+  {
+   "name": "Rust",
+   "repos": 2
   },
   {
    "name": "TypeScript",
@@ -21,42 +25,38 @@
   {
    "name": "Python",
    "repos": 1
-  },
-  {
-   "name": "Shell",
-   "repos": 1
   }
  ],
  "recent": [
+  {
+   "name": "Moss",
+   "language": "Rust",
+   "description": "A calm, native notes app for students: notes as plain files, a schedule synced with your calendars, assignments as a database. Built with Rust and GPUI.",
+   "stars": 0
+  },
+  {
+   "name": "New-Finder-",
+   "language": "Swift",
+   "description": "",
+   "stars": 0
+  },
+  {
+   "name": "Inlet-website",
+   "language": "HTML",
+   "description": "Website for Inlet, a calm, open-source email app for Mac",
+   "stars": 0
+  },
+  {
+   "name": "Inlet",
+   "language": "Rust",
+   "description": "A calm, private email app for Mac. One inbox for all your accounts, no server in between. Tauri + Rust.",
+   "stars": 0
+  },
   {
    "name": "Portfolio-Website",
    "language": "JavaScript",
    "description": "",
    "stars": 0
-  },
-  {
-   "name": "almanac",
-   "language": null,
-   "description": "",
-   "stars": 0
-  },
-  {
-   "name": "hachi-feedback",
-   "language": null,
-   "description": "Feedback from the Hachi private alpha (no code here)",
-   "stars": 0
-  },
-  {
-   "name": "warashi-releases",
-   "language": null,
-   "description": "Downloads and updates for Warashi, the flight recorder for your Mac. https://warashi.app",
-   "stars": 0
-  },
-  {
-   "name": "Adam-Portfolio-Website",
-   "language": "JavaScript",
-   "description": "Adam Markocki \u2014 Macintosh 1984 portfolio",
-   "stars": 1
   }
  ]
 }
